@@ -11,8 +11,9 @@
 # After trimming
 ## Illumina
 ### R1:
-
+<img width="881" height="789" alt="Screenshot 2026-04-21 at 09 12 22" src="https://github.com/user-attachments/assets/e206173f-12da-42a6-a201-d5ae79e8ef35" />
 
 ### R2:
+<img width="839" height="748" alt="Screenshot 2026-04-21 at 09 13 53" src="https://github.com/user-attachments/assets/58daf23a-ac6c-4999-a143-cf1a732744c6" />
 
-#### The quality didn't get a significant improvement after trimming.
+#### The improvement was mainly limited to the first few positions and was largely due to the removal of the first 15 bp by HEADCROP, rather than a substantial overall improvement in read quality. So the quality actually didn't get a significant improvement after trimming.
