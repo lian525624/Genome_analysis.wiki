@@ -17,4 +17,4 @@
 <img width="839" height="748" alt="Screenshot 2026-04-21 at 09 13 53" src="https://github.com/user-attachments/assets/58daf23a-ac6c-4999-a143-cf1a732744c6" />
 
 #### The improvement was mainly limited to the first few positions and was largely due to the removal of the first 15 bp by HEADCROP, rather than a substantial overall improvement in read quality. So the quality actually didn't get a significant improvement after trimming. 
-#### And after discussing FastQC results with TA, it appears that adapter sequences had already been removed from the raw data. So removing the first 15 bp with HEADCROP was not necessary, I'll use the untrimmed reads to do the further analysis.
+#### And after discussing FastQC results with TA, it appears that adapter sequences had already been removed from the raw data. So removing the first 15 bp with HEADCROP may have discarded useful sequence information, I'll use the untrimmed reads to do the further analysis.
