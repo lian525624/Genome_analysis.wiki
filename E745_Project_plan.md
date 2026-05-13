@@ -11,13 +11,8 @@ Whole-genome sequencing data from Illumina,PacBio and Oxford Nanopore. RNA-seq d
 
 
 # Time frame
-<img width="602" height="311" alt="Screenshot 2026-04-15 at 13 21 38" src="https://github.com/user-attachments/assets/ad52279d-1a66-465d-81a4-9d0971fae12a" />
+<img width="601" height="313" alt="Screenshot 2026-05-13 at 15 56 26" src="https://github.com/user-attachments/assets/36d6165d-ac04-429c-a0d0-8660b375579b" />
 
 
 # Data management plan
 <img width="298" height="193" alt="Screenshot 2026-04-10 at 16 59 13" src="https://github.com/user-attachments/assets/deb1753d-b619-4a7a-80da-7276d4e04ce4" />
-
-
-
-
-
