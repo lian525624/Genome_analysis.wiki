@@ -1,0 +1,6 @@
+## E745 vs DO
+#### The alignments use nucmer with the DO reference genome as the reference and the PacBio E745 contigs as the query. For the synteny plot, I used mummerplot with the --filter option. This filters the delta file so that mainly the best one-to-one alignments between the reference and query are displayed, reducing noise from repetitive or secondary matches.
+
+<img width="800" height="800" alt="E745_vs_DO" src="https://github.com/user-attachments/assets/5440e0cb-3233-4cf8-b072-5a39bdd6e85e" />
+
+#### The synteny plot shows that the two genomes share several conserved homologous blocks, but the alignments are not arranged as one continuous diagonal line. This suggests that the genome structures are not fully collinear. Some alignment blocks are in the opposite diagonal orientation, which indicates possible inversions. Other blocks are located in different positions between the reference and query, suggesting translocations or larger-scale rearrangements. The scattered isolated matches may represent repetitive regions, mobile genetic elements, or strain-specific insertions/deletions.
