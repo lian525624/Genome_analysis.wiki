@@ -1,3 +1,7 @@
+## Strand-specific read counting
+
+#### For read counting, I used the reverse-stranded setting (`-s reverse`) because the RNA-seq library is expected to be reverse-stranded. To confirm this choice, I compared the HTSeq-count summary output under different strand settings and checked categories such as `__no_feature` and `__ambiguous`. The reverse-stranded setting produced the most appropriate counting result, so it was used for the downstream differential expression analysis.
+
 ## Percentage of mapped reads
 <img width="243" height="172" alt="Screenshot 2026-05-21 at 15 32 14" src="https://github.com/user-attachments/assets/7ed7cea5-a1eb-41b3-b880-02e7fc4d85cc" />
 
@@ -13,4 +17,4 @@
 ## Count distribution
 <img width="576" height="328" alt="Screenshot 2026-05-21 at 15 39 38" src="https://github.com/user-attachments/assets/e3eccfd4-02a3-4278-8b99-01700a805c87" />
 
-#### The distribution of read counts per gene is skewed. A clear group of genes had zero or very low counts, while most detected genes had moderate counts, and only a small number of genes showed very high counts. This is expected for RNA-seq data because transcript abundance varies strongly between genes. I would not consider all annotated genes to be reliably expressed, especially those with zero or very few reads. 
+#### The distribution of read counts per gene is skewed. A subset of genes have zero or very low counts, while many genes show moderate expression levels, and a smaller number of genes are highly expressed. Because the data were plotted on a log10 scale, the large peak around log10 values of 1.5–2.5 corresponds approximately to genes with 30–300 total counts, indicating that many genes are moderately expressed in this dataset. So most genes appear to be expressed. In this analysis, genes with a total count below 10 across all samples were filtered out before differential expression analysis: `rowSums(counts(dds)) >= 10`. Low-count genes were removed because they contribute little statistical power and may introduce noise into downstream differential expression analysis.
