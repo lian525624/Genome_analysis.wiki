@@ -1,4 +1,4 @@
-### Q23: My differential expression results may differ from the published article for several reasons. Different software tools, parameter settings, reference genomes, annotations, filtering thresholds, and normalization methods can all affect the final count matrix and downstream analysis.
+### Q23: I detected 902 differential expression genes while the published paper got 860 DEGs. It might due to different software tools, parameter settings, reference genomes, annotations, filtering thresholds, and normalization methods that can all affect the final count matrix and downstream analysis.
 
 ## Clustering(Q24)
 <img width="509" height="177" alt="Screenshot 2026-05-13 at 15 21 58" src="https://github.com/user-attachments/assets/b1f3bbfe-0b43-4c41-9f6e-9699df24cc13" />
